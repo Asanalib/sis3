@@ -1,0 +1,23 @@
+artifact_path: /Users/asanalibolat/Desktop/sis3/mlruns/1/models/m-0c900612d27447ab890f74ebf95b76de/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.6
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.18.1
+model_id: m-0c900612d27447ab890f74ebf95b76de
+model_size_bytes: 49658
+model_uuid: m-0c900612d27447ab890f74ebf95b76de
+prompts: null
+run_id: eb3abf0625714bb6877ba33a8424a344
+utc_time_created: '2026-12-15 02:19:05.801263'
