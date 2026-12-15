@@ -13,4 +13,4 @@
 * uvicorn main:app --reload --port 8000
 * streamlit run frontend.py
 * mlflow ui --backend-store-uri sqlite:///mlflow.db --port 5050
-# sis3
+
